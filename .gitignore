@@ -1,0 +1,6 @@
+# Xcode
+*.xcuserstate
+*.xcworkspace
+DerivedData/
+.DS_Store
+Pods/

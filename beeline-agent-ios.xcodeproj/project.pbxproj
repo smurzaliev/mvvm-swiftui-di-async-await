@@ -1,0 +1,619 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		FE2C1EA82E3383DC002EFC2A /* .gitignore in Resources */ = {isa = PBXBuildFile; fileRef = FE2C1EA72E3383D3002EFC2A /* .gitignore */; };
+		FE2C1EAA2E3390CD002EFC2A /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = FE2C1EA92E3390CD002EFC2A /* README.md */; };
+		FE2C1F472E373501002EFC2A /* Swinject in Frameworks */ = {isa = PBXBuildFile; productRef = FE2C1F462E373501002EFC2A /* Swinject */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		FE2C1E7F2E3382DF002EFC2A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = FE2C1E692E3382DE002EFC2A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FE2C1E702E3382DE002EFC2A;
+			remoteInfo = "beeline-agent-ios";
+		};
+		FE2C1E892E3382DF002EFC2A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = FE2C1E692E3382DE002EFC2A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FE2C1E702E3382DE002EFC2A;
+			remoteInfo = "beeline-agent-ios";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		FE2C1F4B2E37351D002EFC2A /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		FE2C1E712E3382DE002EFC2A /* beeline-agent-ios.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "beeline-agent-ios.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		FE2C1E7E2E3382DF002EFC2A /* beeline-agent-iosTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "beeline-agent-iosTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		FE2C1E882E3382DF002EFC2A /* beeline-agent-iosUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "beeline-agent-iosUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		FE2C1EA72E3383D3002EFC2A /* .gitignore */ = {isa = PBXFileReference; lastKnownFileType = text; path = .gitignore; sourceTree = "<group>"; };
+		FE2C1EA92E3390CD002EFC2A /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		FE2C1E732E3382DE002EFC2A /* beeline-agent-ios */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "beeline-agent-ios";
+			sourceTree = "<group>";
+		};
+		FE2C1E812E3382DF002EFC2A /* beeline-agent-iosTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "beeline-agent-iosTests";
+			sourceTree = "<group>";
+		};
+		FE2C1E8B2E3382DF002EFC2A /* beeline-agent-iosUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "beeline-agent-iosUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		FE2C1E6E2E3382DE002EFC2A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FE2C1F472E373501002EFC2A /* Swinject in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FE2C1E7B2E3382DF002EFC2A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FE2C1E852E3382DF002EFC2A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		FE2C1E682E3382DE002EFC2A = {
+			isa = PBXGroup;
+			children = (
+				FE2C1EA92E3390CD002EFC2A /* README.md */,
+				FE2C1EA72E3383D3002EFC2A /* .gitignore */,
+				FE2C1E732E3382DE002EFC2A /* beeline-agent-ios */,
+				FE2C1E812E3382DF002EFC2A /* beeline-agent-iosTests */,
+				FE2C1E8B2E3382DF002EFC2A /* beeline-agent-iosUITests */,
+				FE2C1E722E3382DE002EFC2A /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		FE2C1E722E3382DE002EFC2A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				FE2C1E712E3382DE002EFC2A /* beeline-agent-ios.app */,
+				FE2C1E7E2E3382DF002EFC2A /* beeline-agent-iosTests.xctest */,
+				FE2C1E882E3382DF002EFC2A /* beeline-agent-iosUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		FE2C1E702E3382DE002EFC2A /* beeline-agent-ios */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FE2C1E922E3382DF002EFC2A /* Build configuration list for PBXNativeTarget "beeline-agent-ios" */;
+			buildPhases = (
+				FE2C1E6D2E3382DE002EFC2A /* Sources */,
+				FE2C1E6E2E3382DE002EFC2A /* Frameworks */,
+				FE2C1E6F2E3382DE002EFC2A /* Resources */,
+				FE2C1F4B2E37351D002EFC2A /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				FE2C1E732E3382DE002EFC2A /* beeline-agent-ios */,
+			);
+			name = "beeline-agent-ios";
+			packageProductDependencies = (
+				FE2C1F462E373501002EFC2A /* Swinject */,
+			);
+			productName = "beeline-agent-ios";
+			productReference = FE2C1E712E3382DE002EFC2A /* beeline-agent-ios.app */;
+			productType = "com.apple.product-type.application";
+		};
+		FE2C1E7D2E3382DF002EFC2A /* beeline-agent-iosTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FE2C1E952E3382DF002EFC2A /* Build configuration list for PBXNativeTarget "beeline-agent-iosTests" */;
+			buildPhases = (
+				FE2C1E7A2E3382DF002EFC2A /* Sources */,
+				FE2C1E7B2E3382DF002EFC2A /* Frameworks */,
+				FE2C1E7C2E3382DF002EFC2A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				FE2C1E802E3382DF002EFC2A /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				FE2C1E812E3382DF002EFC2A /* beeline-agent-iosTests */,
+			);
+			name = "beeline-agent-iosTests";
+			packageProductDependencies = (
+			);
+			productName = "beeline-agent-iosTests";
+			productReference = FE2C1E7E2E3382DF002EFC2A /* beeline-agent-iosTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		FE2C1E872E3382DF002EFC2A /* beeline-agent-iosUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FE2C1E982E3382DF002EFC2A /* Build configuration list for PBXNativeTarget "beeline-agent-iosUITests" */;
+			buildPhases = (
+				FE2C1E842E3382DF002EFC2A /* Sources */,
+				FE2C1E852E3382DF002EFC2A /* Frameworks */,
+				FE2C1E862E3382DF002EFC2A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				FE2C1E8A2E3382DF002EFC2A /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				FE2C1E8B2E3382DF002EFC2A /* beeline-agent-iosUITests */,
+			);
+			name = "beeline-agent-iosUITests";
+			packageProductDependencies = (
+			);
+			productName = "beeline-agent-iosUITests";
+			productReference = FE2C1E882E3382DF002EFC2A /* beeline-agent-iosUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		FE2C1E692E3382DE002EFC2A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					FE2C1E702E3382DE002EFC2A = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					FE2C1E7D2E3382DF002EFC2A = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = FE2C1E702E3382DE002EFC2A;
+					};
+					FE2C1E872E3382DF002EFC2A = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = FE2C1E702E3382DE002EFC2A;
+					};
+				};
+			};
+			buildConfigurationList = FE2C1E6C2E3382DE002EFC2A /* Build configuration list for PBXProject "beeline-agent-ios" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = FE2C1E682E3382DE002EFC2A;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				FE2C1F452E373501002EFC2A /* XCRemoteSwiftPackageReference "Swinject" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = FE2C1E722E3382DE002EFC2A /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				FE2C1E702E3382DE002EFC2A /* beeline-agent-ios */,
+				FE2C1E7D2E3382DF002EFC2A /* beeline-agent-iosTests */,
+				FE2C1E872E3382DF002EFC2A /* beeline-agent-iosUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		FE2C1E6F2E3382DE002EFC2A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FE2C1EA82E3383DC002EFC2A /* .gitignore in Resources */,
+				FE2C1EAA2E3390CD002EFC2A /* README.md in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FE2C1E7C2E3382DF002EFC2A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FE2C1E862E3382DF002EFC2A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		FE2C1E6D2E3382DE002EFC2A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FE2C1E7A2E3382DF002EFC2A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FE2C1E842E3382DF002EFC2A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		FE2C1E802E3382DF002EFC2A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = FE2C1E702E3382DE002EFC2A /* beeline-agent-ios */;
+			targetProxy = FE2C1E7F2E3382DF002EFC2A /* PBXContainerItemProxy */;
+		};
+		FE2C1E8A2E3382DF002EFC2A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = FE2C1E702E3382DE002EFC2A /* beeline-agent-ios */;
+			targetProxy = FE2C1E892E3382DF002EFC2A /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		FE2C1E902E3382DF002EFC2A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = G9PZ3UK432;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		FE2C1E912E3382DF002EFC2A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = G9PZ3UK432;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		FE2C1E932E3382DF002EFC2A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = G9PZ3UK432;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Beeline Agent";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "kg.beeline-agent-ios.app.beeline-agent-ios";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		FE2C1E942E3382DF002EFC2A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = G9PZ3UK432;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Beeline Agent";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "kg.beeline-agent-ios.app.beeline-agent-ios";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		FE2C1E962E3382DF002EFC2A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = G9PZ3UK432;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "kg.beeline-agent-ios.app.beeline-agent-iosTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/beeline-agent-ios.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/beeline-agent-ios";
+			};
+			name = Debug;
+		};
+		FE2C1E972E3382DF002EFC2A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = G9PZ3UK432;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "kg.beeline-agent-ios.app.beeline-agent-iosTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/beeline-agent-ios.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/beeline-agent-ios";
+			};
+			name = Release;
+		};
+		FE2C1E992E3382DF002EFC2A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = G9PZ3UK432;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "kg.beeline-agent-ios.app.beeline-agent-iosUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "beeline-agent-ios";
+			};
+			name = Debug;
+		};
+		FE2C1E9A2E3382DF002EFC2A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = G9PZ3UK432;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "kg.beeline-agent-ios.app.beeline-agent-iosUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "beeline-agent-ios";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		FE2C1E6C2E3382DE002EFC2A /* Build configuration list for PBXProject "beeline-agent-ios" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FE2C1E902E3382DF002EFC2A /* Debug */,
+				FE2C1E912E3382DF002EFC2A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FE2C1E922E3382DF002EFC2A /* Build configuration list for PBXNativeTarget "beeline-agent-ios" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FE2C1E932E3382DF002EFC2A /* Debug */,
+				FE2C1E942E3382DF002EFC2A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FE2C1E952E3382DF002EFC2A /* Build configuration list for PBXNativeTarget "beeline-agent-iosTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FE2C1E962E3382DF002EFC2A /* Debug */,
+				FE2C1E972E3382DF002EFC2A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FE2C1E982E3382DF002EFC2A /* Build configuration list for PBXNativeTarget "beeline-agent-iosUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FE2C1E992E3382DF002EFC2A /* Debug */,
+				FE2C1E9A2E3382DF002EFC2A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		FE2C1F452E373501002EFC2A /* XCRemoteSwiftPackageReference "Swinject" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Swinject/Swinject.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.9.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		FE2C1F462E373501002EFC2A /* Swinject */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FE2C1F452E373501002EFC2A /* XCRemoteSwiftPackageReference "Swinject" */;
+			productName = Swinject;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = FE2C1E692E3382DE002EFC2A /* Project object */;
+}
