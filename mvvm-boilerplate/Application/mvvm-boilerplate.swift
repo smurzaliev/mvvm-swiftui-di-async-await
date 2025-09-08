@@ -1,6 +1,6 @@
 //
-//  beeline_agent_iosApp.swift
-//  beeline-agent-ios
+//  mvvm-boilerplate.swift
+//  mvvm-boilerplate
 //
 //  Created by Samat on 25/7/25.
 //
@@ -8,7 +8,7 @@
 import SwiftUI
 
 @main
-struct beeline_agent_iosApp: App {
+struct mvvm_boilerplate: App {
     var body: some Scene {
         WindowGroup {
             ContentView()

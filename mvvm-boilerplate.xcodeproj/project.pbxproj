@@ -51,19 +51,9 @@
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		FE2C1E732E3382DE002EFC2A /* beeline-agent-ios */ = {
+		FE2C1E732E3382DE002EFC2A /* mvvm-boilerplate */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = "beeline-agent-ios";
-			sourceTree = "<group>";
-		};
-		FE2C1E812E3382DF002EFC2A /* beeline-agent-iosTests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = "beeline-agent-iosTests";
-			sourceTree = "<group>";
-		};
-		FE2C1E8B2E3382DF002EFC2A /* beeline-agent-iosUITests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = "beeline-agent-iosUITests";
+			path = "mvvm-boilerplate";
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -99,9 +89,7 @@
 			children = (
 				FE2C1EA92E3390CD002EFC2A /* README.md */,
 				FE2C1EA72E3383D3002EFC2A /* .gitignore */,
-				FE2C1E732E3382DE002EFC2A /* beeline-agent-ios */,
-				FE2C1E812E3382DF002EFC2A /* beeline-agent-iosTests */,
-				FE2C1E8B2E3382DF002EFC2A /* beeline-agent-iosUITests */,
+				FE2C1E732E3382DE002EFC2A /* mvvm-boilerplate */,
 				FE2C1E722E3382DE002EFC2A /* Products */,
 			);
 			sourceTree = "<group>";
@@ -133,7 +121,7 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				FE2C1E732E3382DE002EFC2A /* beeline-agent-ios */,
+				FE2C1E732E3382DE002EFC2A /* mvvm-boilerplate */,
 			);
 			name = "beeline-agent-ios";
 			packageProductDependencies = (
@@ -156,9 +144,6 @@
 			dependencies = (
 				FE2C1E802E3382DF002EFC2A /* PBXTargetDependency */,
 			);
-			fileSystemSynchronizedGroups = (
-				FE2C1E812E3382DF002EFC2A /* beeline-agent-iosTests */,
-			);
 			name = "beeline-agent-iosTests";
 			packageProductDependencies = (
 			);
@@ -178,9 +163,6 @@
 			);
 			dependencies = (
 				FE2C1E8A2E3382DF002EFC2A /* PBXTargetDependency */,
-			);
-			fileSystemSynchronizedGroups = (
-				FE2C1E8B2E3382DF002EFC2A /* beeline-agent-iosUITests */,
 			);
 			name = "beeline-agent-iosUITests";
 			packageProductDependencies = (
@@ -212,7 +194,7 @@
 					};
 				};
 			};
-			buildConfigurationList = FE2C1E6C2E3382DE002EFC2A /* Build configuration list for PBXProject "beeline-agent-ios" */;
+			buildConfigurationList = FE2C1E6C2E3382DE002EFC2A /* Build configuration list for PBXProject "mvvm-boilerplate" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -431,7 +413,7 @@
 				DEVELOPMENT_TEAM = G9PZ3UK432;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = "Beeline Agent";
+				INFOPLIST_KEY_CFBundleDisplayName = BeeAgent;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -444,7 +426,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "kg.beeline-agent-ios.app.beeline-agent-ios";
+				PRODUCT_BUNDLE_IDENTIFIER = "kg.mvvm.swiftui.async-await.boilerplate";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
@@ -462,7 +444,7 @@
 				DEVELOPMENT_TEAM = G9PZ3UK432;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = "Beeline Agent";
+				INFOPLIST_KEY_CFBundleDisplayName = BeeAgent;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -475,7 +457,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "kg.beeline-agent-ios.app.beeline-agent-ios";
+				PRODUCT_BUNDLE_IDENTIFIER = "kg.mvvm.swiftui.async-await.boilerplate";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
@@ -558,7 +540,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		FE2C1E6C2E3382DE002EFC2A /* Build configuration list for PBXProject "beeline-agent-ios" */ = {
+		FE2C1E6C2E3382DE002EFC2A /* Build configuration list for PBXProject "mvvm-boilerplate" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				FE2C1E902E3382DF002EFC2A /* Debug */,

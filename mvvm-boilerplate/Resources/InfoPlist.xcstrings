@@ -8,7 +8,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "new",
-            "value" : "Beeline Agent"
+            "value" : "BeeAgent"
           }
         },
         "ky" : {
@@ -19,7 +19,7 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "translated",
+            "state" : "needs_review",
             "value" : "Beeline Agent"
           }
         }
